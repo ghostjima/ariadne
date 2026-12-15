@@ -19,26 +19,26 @@
     "@ariadne/inbox": "workspace:*",
     "@ariadne/rules": "workspace:*",
     "@ariadne/runner": "workspace:*",
-    "@fontsource/ibm-plex-mono": "5.3.0",
-    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
     "@ghostjima/stoa-react": "link:../../../stoa/packages/react",
     "@ghostjima/stoa-tokens": "link:../../../stoa/packages/tokens",
     "@xstate/react": "6.1.0",
-    "react": "19.3.0",
-    "react-aria-components": "1.21.1",
-    "react-dom": "19.3.0",
-    "xstate": "5.32.6"
+    "react": "19.3.1",
+    "react-aria-components": "1.23.0",
+    "react-dom": "19.3.1",
+    "xstate": "5.33.5"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
-    "@playwright/test": "1.63.0",
-    "@types/node": "^22.20.4",
-    "@types/react": "^19.3.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "lighthouse": "13.5.0",
-    "typescript": "6.0.3",
-    "vite": "8.3.1",
-    "vitest": "5.0.2"
+    "@vitejs/plugin-react": "6.3.1",
+    "lighthouse": "13.8.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   }
 }
